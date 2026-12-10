@@ -1,0 +1,6393 @@
+[
+  {
+    "id": 1,
+    "name": "ChatGPT",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten",
+      "Gambar & Desain"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://chatgpt.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 1
+  },
+  {
+    "id": 2,
+    "name": "Google Gemini",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://gemini.google.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 2
+  },
+  {
+    "id": 3,
+    "name": "Claude AI",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://claude.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 3
+  },
+  {
+    "id": 4,
+    "name": "Microsoft Copilot",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://copilot.microsoft.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 4
+  },
+  {
+    "id": 5,
+    "name": "Perplexity AI",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://perplexity.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 5
+  },
+  {
+    "id": 6,
+    "name": "DeepSeek",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://chat.deepseek.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 6
+  },
+  {
+    "id": 7,
+    "name": "Grok",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://grok.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 7
+  },
+  {
+    "id": 8,
+    "name": "Meta AI",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://meta.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 8
+  },
+  {
+    "id": 9,
+    "name": "Mistral Le Chat",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://chat.mistral.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 9
+  },
+  {
+    "id": 10,
+    "name": "Poe",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://poe.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 10
+  },
+  {
+    "id": 11,
+    "name": "Qwen Chat",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://chat.qwen.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 11
+  },
+  {
+    "id": 12,
+    "name": "Kimi",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://kimi.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 12
+  },
+  {
+    "id": 13,
+    "name": "You.com",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://you.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 13
+  },
+  {
+    "id": 14,
+    "name": "Pi AI",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://pi.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 14
+  },
+  {
+    "id": 15,
+    "name": "Character.AI",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://character.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 15
+  },
+  {
+    "id": 16,
+    "name": "HuggingChat",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://huggingface.co/chat",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 16
+  },
+  {
+    "id": 17,
+    "name": "Duck.ai",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://duck.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 17
+  },
+  {
+    "id": 18,
+    "name": "Phind",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://phind.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 18
+  },
+  {
+    "id": 19,
+    "name": "Monica AI",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://monica.im",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 19
+  },
+  {
+    "id": 20,
+    "name": "Genspark",
+    "category": "Chatbot & Asisten",
+    "categories": [
+      "Chatbot & Asisten"
+    ],
+    "description": "Chat, menjawab pertanyaan, dan membantu tugas",
+    "url": "https://genspark.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 20
+  },
+  {
+    "id": 21,
+    "name": "GitHub Copilot",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://github.com/features/copilot",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 21
+  },
+  {
+    "id": 22,
+    "name": "Cursor",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://cursor.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 22
+  },
+  {
+    "id": 23,
+    "name": "Windsurf",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://windsurf.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 23
+  },
+  {
+    "id": 24,
+    "name": "Replit AI",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://replit.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 24
+  },
+  {
+    "id": 25,
+    "name": "Lovable",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://lovable.dev",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 25
+  },
+  {
+    "id": 26,
+    "name": "Bolt.new",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://bolt.new",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 26
+  },
+  {
+    "id": 27,
+    "name": "v0 by Vercel",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://v0.app",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 27
+  },
+  {
+    "id": 28,
+    "name": "Google AI Studio",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://aistudio.google.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 28
+  },
+  {
+    "id": 29,
+    "name": "Firebase Studio",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://firebase.studio",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 29
+  },
+  {
+    "id": 30,
+    "name": "Tabnine",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://tabnine.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 30
+  },
+  {
+    "id": 31,
+    "name": "Sourcegraph Cody",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://sourcegraph.com/cody",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 31
+  },
+  {
+    "id": 32,
+    "name": "JetBrains AI",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://jetbrains.com/ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 32
+  },
+  {
+    "id": 33,
+    "name": "Amazon Q Developer",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://aws.amazon.com/q/developer",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 33
+  },
+  {
+    "id": 34,
+    "name": "CodeRabbit",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://coderabbit.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 34
+  },
+  {
+    "id": 35,
+    "name": "Qodo",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://qodo.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 35
+  },
+  {
+    "id": 36,
+    "name": "Blackbox AI",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://blackbox.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 36
+  },
+  {
+    "id": 37,
+    "name": "Continue",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://continue.dev",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 37
+  },
+  {
+    "id": 38,
+    "name": "Aider",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://aider.chat",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 38
+  },
+  {
+    "id": 39,
+    "name": "OpenAI Codex",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://openai.com/codex",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 39
+  },
+  {
+    "id": 40,
+    "name": "Devin AI",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://devin.ai",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 40
+  },
+  {
+    "id": 41,
+    "name": "Claude Code",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://claude.com/product/claude-code",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 41
+  },
+  {
+    "id": 42,
+    "name": "Cline",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://cline.bot",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 42
+  },
+  {
+    "id": 43,
+    "name": "Roo Code",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://roocode.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 43
+  },
+  {
+    "id": 44,
+    "name": "Codeium",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://codeium.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 44
+  },
+  {
+    "id": 45,
+    "name": "Augment Code",
+    "category": "Coding & Developer",
+    "categories": [
+      "Coding & Developer"
+    ],
+    "description": "Menulis, memahami, dan memperbaiki kode",
+    "url": "https://augmentcode.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 45
+  },
+  {
+    "id": 46,
+    "name": "Google Stitch",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://stitch.withgoogle.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 46
+  },
+  {
+    "id": 47,
+    "name": "Framer AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://framer.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 47
+  },
+  {
+    "id": 48,
+    "name": "Webflow AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://webflow.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 48
+  },
+  {
+    "id": 49,
+    "name": "Wix AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://wix.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 49
+  },
+  {
+    "id": 50,
+    "name": "Durable AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://durable.co",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 50
+  },
+  {
+    "id": 51,
+    "name": "10Web",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://10web.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 51
+  },
+  {
+    "id": 52,
+    "name": "Hostinger AI Builder",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://hostinger.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 52
+  },
+  {
+    "id": 53,
+    "name": "Relume",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://relume.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 53
+  },
+  {
+    "id": 54,
+    "name": "Uizard",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://uizard.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 54
+  },
+  {
+    "id": 55,
+    "name": "Galileo AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://usegalileo.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 55
+  },
+  {
+    "id": 56,
+    "name": "Visily",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://visily.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 56
+  },
+  {
+    "id": 57,
+    "name": "Figma AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://figma.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 57
+  },
+  {
+    "id": 58,
+    "name": "Builder.io",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://builder.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 58
+  },
+  {
+    "id": 59,
+    "name": "FlutterFlow AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://flutterflow.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 59
+  },
+  {
+    "id": 60,
+    "name": "Bubble AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://bubble.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 60
+  },
+  {
+    "id": 61,
+    "name": "Softr AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://softr.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 61
+  },
+  {
+    "id": 62,
+    "name": "Glide",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://glideapps.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 62
+  },
+  {
+    "id": 63,
+    "name": "Appy Pie AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://appypie.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 63
+  },
+  {
+    "id": 64,
+    "name": "Dora AI",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://dora.run",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 64
+  },
+  {
+    "id": 65,
+    "name": "Typedream",
+    "category": "Website & UI/UX",
+    "categories": [
+      "Website & UI/UX"
+    ],
+    "description": "Membuat website, aplikasi, dan desain UI/UX",
+    "url": "https://typedream.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 65
+  },
+  {
+    "id": 66,
+    "name": "Gamma AI",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://gamma.app",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 66
+  },
+  {
+    "id": 67,
+    "name": "Beautiful.ai",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://beautiful.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 67
+  },
+  {
+    "id": 68,
+    "name": "Tome",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://tome.app",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 68
+  },
+  {
+    "id": 69,
+    "name": "Canva AI",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://canva.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 69
+  },
+  {
+    "id": 70,
+    "name": "Slidesgo AI",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://slidesgo.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 70
+  },
+  {
+    "id": 71,
+    "name": "SlidesAI",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://slidesai.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 71
+  },
+  {
+    "id": 72,
+    "name": "Plus AI",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://plusai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 72
+  },
+  {
+    "id": 73,
+    "name": "Presentations.AI",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://presentations.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 73
+  },
+  {
+    "id": 74,
+    "name": "Pitch",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://pitch.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 74
+  },
+  {
+    "id": 75,
+    "name": "Decktopus",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://decktopus.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 75
+  },
+  {
+    "id": 76,
+    "name": "Smallppt",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://smallppt.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 76
+  },
+  {
+    "id": 77,
+    "name": "PopAi",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://popai.pro",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 77
+  },
+  {
+    "id": 78,
+    "name": "MagicSlides",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://magicslides.app",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 78
+  },
+  {
+    "id": 79,
+    "name": "AIPPT",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://aippt.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 79
+  },
+  {
+    "id": 80,
+    "name": "Prezi AI",
+    "category": "Presentasi & PPT",
+    "categories": [
+      "Presentasi & PPT"
+    ],
+    "description": "Membuat dan mempercantik presentasi",
+    "url": "https://prezi.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 80
+  },
+  {
+    "id": 81,
+    "name": "Midjourney",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://midjourney.com",
+    "access": "Berbayar",
+    "platform": "Web + Aplikasi",
+    "original": 81
+  },
+  {
+    "id": 82,
+    "name": "Adobe Firefly",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://firefly.adobe.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 83
+  },
+  {
+    "id": 83,
+    "name": "Leonardo AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain",
+      "3D & Game"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://leonardo.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 84
+  },
+  {
+    "id": 84,
+    "name": "Ideogram",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://ideogram.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 85
+  },
+  {
+    "id": 85,
+    "name": "Freepik AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://freepik.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 86
+  },
+  {
+    "id": 86,
+    "name": "Recraft AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://recraft.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 87
+  },
+  {
+    "id": 87,
+    "name": "Krea AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://krea.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 88
+  },
+  {
+    "id": 88,
+    "name": "Playground AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://playground.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 89
+  },
+  {
+    "id": 89,
+    "name": "NightCafe",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://nightcafe.studio",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 90
+  },
+  {
+    "id": 90,
+    "name": "Dream by WOMBO",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://dream.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 91
+  },
+  {
+    "id": 91,
+    "name": "Microsoft Designer",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://designer.microsoft.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 92
+  },
+  {
+    "id": 92,
+    "name": "Clipdrop",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://clipdrop.co",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 93
+  },
+  {
+    "id": 93,
+    "name": "Photoroom",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://photoroom.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 94
+  },
+  {
+    "id": 94,
+    "name": "Pixlr AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://pixlr.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 95
+  },
+  {
+    "id": 95,
+    "name": "Fotor AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://fotor.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 96
+  },
+  {
+    "id": 96,
+    "name": "Picsart AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://picsart.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 97
+  },
+  {
+    "id": 97,
+    "name": "Artbreeder",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://artbreeder.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 98
+  },
+  {
+    "id": 98,
+    "name": "Tensor.Art",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://tensor.art",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 99
+  },
+  {
+    "id": 99,
+    "name": "SeaArt AI",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://seaart.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 100
+  },
+  {
+    "id": 100,
+    "name": "OpenArt",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://openart.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 101
+  },
+  {
+    "id": 101,
+    "name": "Civitai",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://civitai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 102
+  },
+  {
+    "id": 102,
+    "name": "getimg.ai",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://getimg.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 103
+  },
+  {
+    "id": 103,
+    "name": "DreamStudio",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://dreamstudio.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 104
+  },
+  {
+    "id": 104,
+    "name": "Mage.space",
+    "category": "Gambar & Desain",
+    "categories": [
+      "Gambar & Desain"
+    ],
+    "description": "Membuat gambar dan desain kreatif",
+    "url": "https://mage.space",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 105
+  },
+  {
+    "id": 105,
+    "name": "Sora",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://sora.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 106
+  },
+  {
+    "id": 106,
+    "name": "Runway",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://runwayml.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 107
+  },
+  {
+    "id": 107,
+    "name": "Kling AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://klingai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 108
+  },
+  {
+    "id": 108,
+    "name": "Pika",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://pika.art",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 109
+  },
+  {
+    "id": 109,
+    "name": "Luma Dream Machine",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi",
+      "3D & Game"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://lumalabs.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 110
+  },
+  {
+    "id": 110,
+    "name": "Google Flow",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://labs.google/fx/tools/flow",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 111
+  },
+  {
+    "id": 111,
+    "name": "Hailuo AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://hailuoai.video",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 112
+  },
+  {
+    "id": 112,
+    "name": "PixVerse",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://pixverse.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 113
+  },
+  {
+    "id": 113,
+    "name": "Vidu AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://vidu.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 114
+  },
+  {
+    "id": 114,
+    "name": "Kaiber",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://kaiber.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 115
+  },
+  {
+    "id": 115,
+    "name": "Genmo",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://genmo.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 116
+  },
+  {
+    "id": 116,
+    "name": "Haiper AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://haiper.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 117
+  },
+  {
+    "id": 117,
+    "name": "InVideo AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://invideo.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 118
+  },
+  {
+    "id": 118,
+    "name": "Fliki",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://fliki.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 119
+  },
+  {
+    "id": 119,
+    "name": "Synthesia",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://synthesia.io",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 120
+  },
+  {
+    "id": 120,
+    "name": "HeyGen",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://heygen.com",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 121
+  },
+  {
+    "id": 121,
+    "name": "D-ID",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://d-id.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 122
+  },
+  {
+    "id": 122,
+    "name": "Colossyan",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://colossyan.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 123
+  },
+  {
+    "id": 123,
+    "name": "DeepBrain AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://deepbrain.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 124
+  },
+  {
+    "id": 124,
+    "name": "CapCut AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://capcut.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 125
+  },
+  {
+    "id": 125,
+    "name": "VEED AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://veed.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 126
+  },
+  {
+    "id": 126,
+    "name": "Descript",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://descript.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 127
+  },
+  {
+    "id": 127,
+    "name": "OpusClip",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://opus.pro",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 128
+  },
+  {
+    "id": 128,
+    "name": "Vizard AI",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://vizard.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 129
+  },
+  {
+    "id": 129,
+    "name": "Captions",
+    "category": "Video & Animasi",
+    "categories": [
+      "Video & Animasi",
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Membuat atau mengedit video dan animasi",
+    "url": "https://captions.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 130
+  },
+  {
+    "id": 130,
+    "name": "Suno AI",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://suno.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 131
+  },
+  {
+    "id": 131,
+    "name": "Udio",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://udio.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 132
+  },
+  {
+    "id": 132,
+    "name": "ElevenLabs",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://elevenlabs.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 133
+  },
+  {
+    "id": 133,
+    "name": "Murf AI",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://murf.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 134
+  },
+  {
+    "id": 134,
+    "name": "PlayHT",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://play.ht",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 135
+  },
+  {
+    "id": 135,
+    "name": "Speechify",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://speechify.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 136
+  },
+  {
+    "id": 136,
+    "name": "LOVO AI",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://lovo.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 137
+  },
+  {
+    "id": 137,
+    "name": "Resemble AI",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://resemble.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 138
+  },
+  {
+    "id": 138,
+    "name": "AIVA",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://aiva.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 139
+  },
+  {
+    "id": 139,
+    "name": "Soundraw",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://soundraw.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 140
+  },
+  {
+    "id": 140,
+    "name": "Beatoven.ai",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://beatoven.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 141
+  },
+  {
+    "id": 141,
+    "name": "Boomy",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://boomy.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 142
+  },
+  {
+    "id": 142,
+    "name": "Mubert",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://mubert.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 143
+  },
+  {
+    "id": 143,
+    "name": "Stable Audio",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://stableaudio.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 144
+  },
+  {
+    "id": 144,
+    "name": "Kits AI",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://kits.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 145
+  },
+  {
+    "id": 145,
+    "name": "Lalal.ai",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://lalal.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 146
+  },
+  {
+    "id": 146,
+    "name": "Moises",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://moises.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 147
+  },
+  {
+    "id": 147,
+    "name": "Adobe Podcast",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://podcast.adobe.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 148
+  },
+  {
+    "id": 148,
+    "name": "Krisp",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://krisp.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 149
+  },
+  {
+    "id": 149,
+    "name": "Riffusion",
+    "category": "Musik & Audio",
+    "categories": [
+      "Musik & Audio"
+    ],
+    "description": "Membuat, mengolah, atau mentranskripsi audio",
+    "url": "https://riffusion.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 150
+  },
+  {
+    "id": 150,
+    "name": "Elicit",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://elicit.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 151
+  },
+  {
+    "id": 151,
+    "name": "Consensus",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://consensus.app",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 152
+  },
+  {
+    "id": 152,
+    "name": "SciSpace",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://scispace.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 153
+  },
+  {
+    "id": 153,
+    "name": "ResearchRabbit",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://researchrabbit.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 154
+  },
+  {
+    "id": 154,
+    "name": "Connected Papers",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://connectedpapers.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 155
+  },
+  {
+    "id": 155,
+    "name": "Litmaps",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://litmaps.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 156
+  },
+  {
+    "id": 156,
+    "name": "Semantic Scholar",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://semanticscholar.org",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 157
+  },
+  {
+    "id": 157,
+    "name": "Scite",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://scite.ai",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 158
+  },
+  {
+    "id": 158,
+    "name": "Scholarcy",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://scholarcy.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 159
+  },
+  {
+    "id": 159,
+    "name": "Jenni AI",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://jenni.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 160
+  },
+  {
+    "id": 160,
+    "name": "Paperpal",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://paperpal.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 161
+  },
+  {
+    "id": 161,
+    "name": "Writefull",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://writefull.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 162
+  },
+  {
+    "id": 162,
+    "name": "Trinka AI",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://trinka.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 163
+  },
+  {
+    "id": 163,
+    "name": "Explainpaper",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://explainpaper.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 164
+  },
+  {
+    "id": 164,
+    "name": "Humata AI",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://humata.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 165
+  },
+  {
+    "id": 165,
+    "name": "ChatPDF",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://chatpdf.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 166
+  },
+  {
+    "id": 166,
+    "name": "AskYourPDF",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://askyourpdf.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 167
+  },
+  {
+    "id": 167,
+    "name": "NotebookLM",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://notebooklm.google.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 168
+  },
+  {
+    "id": 168,
+    "name": "Afforai",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://afforai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 169
+  },
+  {
+    "id": 169,
+    "name": "Julius AI",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://julius.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 170
+  },
+  {
+    "id": 170,
+    "name": "DataLab",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://datalab.to",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 171
+  },
+  {
+    "id": 171,
+    "name": "Wolfram Alpha",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://wolframalpha.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 172
+  },
+  {
+    "id": 172,
+    "name": "Mathway",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://mathway.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 173
+  },
+  {
+    "id": 173,
+    "name": "Photomath",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://photomath.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 174
+  },
+  {
+    "id": 174,
+    "name": "Symbolab",
+    "category": "Riset & Akademik",
+    "categories": [
+      "Riset & Akademik"
+    ],
+    "description": "Membantu pencarian, membaca, dan analisis referensi",
+    "url": "https://symbolab.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 175
+  },
+  {
+    "id": 175,
+    "name": "Grammarly",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://grammarly.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 176
+  },
+  {
+    "id": 176,
+    "name": "QuillBot",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://quillbot.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 177
+  },
+  {
+    "id": 177,
+    "name": "DeepL",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://deepl.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 178
+  },
+  {
+    "id": 178,
+    "name": "DeepL Write",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://deepl.com/write",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 179
+  },
+  {
+    "id": 179,
+    "name": "Wordtune",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://wordtune.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 180
+  },
+  {
+    "id": 180,
+    "name": "Jasper AI",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://jasper.ai",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 181
+  },
+  {
+    "id": 181,
+    "name": "Copy.ai",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://copy.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 182
+  },
+  {
+    "id": 182,
+    "name": "Writesonic",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://writesonic.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 183
+  },
+  {
+    "id": 183,
+    "name": "Rytr",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://rytr.me",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 184
+  },
+  {
+    "id": 184,
+    "name": "Sudowrite",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://sudowrite.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 185
+  },
+  {
+    "id": 185,
+    "name": "HyperWrite",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://hyperwriteai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 186
+  },
+  {
+    "id": 186,
+    "name": "LanguageTool",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://languagetool.org",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 187
+  },
+  {
+    "id": 187,
+    "name": "ProWritingAid",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://prowritingaid.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 188
+  },
+  {
+    "id": 188,
+    "name": "Simplified",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://simplified.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 189
+  },
+  {
+    "id": 189,
+    "name": "Anyword",
+    "category": "Menulis & Bahasa",
+    "categories": [
+      "Menulis & Bahasa",
+      "Marketing & Sosmed"
+    ],
+    "description": "Menulis, menyunting, dan menerjemahkan teks",
+    "url": "https://anyword.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 190
+  },
+  {
+    "id": 190,
+    "name": "Google Colab",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://colab.research.google.com",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 191
+  },
+  {
+    "id": 191,
+    "name": "Kaggle",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://kaggle.com",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 192
+  },
+  {
+    "id": 192,
+    "name": "Hugging Face",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://huggingface.co",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 193
+  },
+  {
+    "id": 193,
+    "name": "Roboflow",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://roboflow.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 194
+  },
+  {
+    "id": 194,
+    "name": "Teachable Machine",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://teachablemachine.withgoogle.com",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 195
+  },
+  {
+    "id": 195,
+    "name": "DataRobot",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://datarobot.com",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 196
+  },
+  {
+    "id": 196,
+    "name": "H2O.ai",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://h2o.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 197
+  },
+  {
+    "id": 197,
+    "name": "Akkio",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://akkio.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 198
+  },
+  {
+    "id": 198,
+    "name": "Obviously AI",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML",
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://obviously.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 199
+  },
+  {
+    "id": 199,
+    "name": "Orange Data Mining",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://orangedatamining.com",
+    "access": "Gratis",
+    "platform": "Web + Desktop",
+    "original": 200
+  },
+  {
+    "id": 200,
+    "name": "KNIME",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://knime.com",
+    "access": "Gratis",
+    "platform": "Web + Desktop",
+    "original": 201
+  },
+  {
+    "id": 201,
+    "name": "RapidMiner / Altair AI Studio",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://altair.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 202
+  },
+  {
+    "id": 202,
+    "name": "Dataiku",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://dataiku.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 203
+  },
+  {
+    "id": 203,
+    "name": "Weights & Biases",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://wandb.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 204
+  },
+  {
+    "id": 204,
+    "name": "Comet ML",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://comet.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 205
+  },
+  {
+    "id": 205,
+    "name": "Label Studio",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://labelstud.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 206
+  },
+  {
+    "id": 206,
+    "name": "V7",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://v7labs.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 207
+  },
+  {
+    "id": 207,
+    "name": "Hex",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://hex.tech",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 209
+  },
+  {
+    "id": 208,
+    "name": "Deepnote",
+    "category": "Data Science & ML",
+    "categories": [
+      "Data Science & ML"
+    ],
+    "description": "Eksperimen, dataset, dan machine learning",
+    "url": "https://deepnote.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 210
+  },
+  {
+    "id": 209,
+    "name": "Zapier AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://zapier.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 211
+  },
+  {
+    "id": 210,
+    "name": "Make",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://make.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 212
+  },
+  {
+    "id": 211,
+    "name": "n8n",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://n8n.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 213
+  },
+  {
+    "id": 212,
+    "name": "Lindy AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://lindy.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 214
+  },
+  {
+    "id": 213,
+    "name": "Bardeen",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://bardeen.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 215
+  },
+  {
+    "id": 214,
+    "name": "Relevance AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://relevanceai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 216
+  },
+  {
+    "id": 215,
+    "name": "Gumloop",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://gumloop.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 217
+  },
+  {
+    "id": 216,
+    "name": "Taskade",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas",
+      "Diagram & Mind Map"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://taskade.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 218
+  },
+  {
+    "id": 217,
+    "name": "Notion AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://notion.so",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 219
+  },
+  {
+    "id": 218,
+    "name": "ClickUp AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://clickup.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 220
+  },
+  {
+    "id": 219,
+    "name": "Motion",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://usemotion.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 221
+  },
+  {
+    "id": 220,
+    "name": "Reclaim AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://reclaim.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 222
+  },
+  {
+    "id": 221,
+    "name": "Mem AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://mem.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 223
+  },
+  {
+    "id": 222,
+    "name": "Tana",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://tana.inc",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 224
+  },
+  {
+    "id": 223,
+    "name": "Otter.ai",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://otter.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 225
+  },
+  {
+    "id": 224,
+    "name": "Fireflies.ai",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://fireflies.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 226
+  },
+  {
+    "id": 225,
+    "name": "Fathom",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://fathom.video",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 227
+  },
+  {
+    "id": 226,
+    "name": "tl-dv",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://tldv.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 228
+  },
+  {
+    "id": 227,
+    "name": "Read AI",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://read.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 229
+  },
+  {
+    "id": 228,
+    "name": "Granola",
+    "category": "Otomatisasi & Produktivitas",
+    "categories": [
+      "Otomatisasi & Produktivitas"
+    ],
+    "description": "Mengotomatiskan pekerjaan dan meningkatkan produktivitas",
+    "url": "https://granola.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 230
+  },
+  {
+    "id": 229,
+    "name": "Meshy AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://meshy.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 231
+  },
+  {
+    "id": 230,
+    "name": "Tripo AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://tripo3d.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 232
+  },
+  {
+    "id": 231,
+    "name": "Spline AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://spline.design",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 234
+  },
+  {
+    "id": 232,
+    "name": "Kaedim",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://kaedim3d.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 235
+  },
+  {
+    "id": 233,
+    "name": "Scenario AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://scenario.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 236
+  },
+  {
+    "id": 234,
+    "name": "Inworld AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://inworld.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 238
+  },
+  {
+    "id": 235,
+    "name": "Convai",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://convai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 239
+  },
+  {
+    "id": 236,
+    "name": "Rosebud AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://rosebud.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 240
+  },
+  {
+    "id": 237,
+    "name": "Layer AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://layer.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 241
+  },
+  {
+    "id": 238,
+    "name": "Promethean AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://prometheanai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 242
+  },
+  {
+    "id": 239,
+    "name": "Cascadeur",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://cascadeur.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 243
+  },
+  {
+    "id": 240,
+    "name": "DeepMotion",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://deepmotion.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 244
+  },
+  {
+    "id": 241,
+    "name": "Move AI",
+    "category": "3D & Game",
+    "categories": [
+      "3D & Game"
+    ],
+    "description": "Membuat aset 3D dan pengalaman game",
+    "url": "https://move.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 245
+  },
+  {
+    "id": 242,
+    "name": "Khanmigo",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://khanacademy.org/khan-labs",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 246
+  },
+  {
+    "id": 243,
+    "name": "MagicSchool",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://magicschool.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 247
+  },
+  {
+    "id": 244,
+    "name": "SchoolAI",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://schoolai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 248
+  },
+  {
+    "id": 245,
+    "name": "Brisk Teaching",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://briskteaching.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 249
+  },
+  {
+    "id": 246,
+    "name": "Quizizz",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://quizizz.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 250
+  },
+  {
+    "id": 247,
+    "name": "Quizlet",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://quizlet.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 251
+  },
+  {
+    "id": 248,
+    "name": "StudyFetch",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://studyfetch.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 252
+  },
+  {
+    "id": 249,
+    "name": "Knowt",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://knowt.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 253
+  },
+  {
+    "id": 250,
+    "name": "Mindgrasp",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://mindgrasp.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 254
+  },
+  {
+    "id": 251,
+    "name": "Gizmo",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://gizmo.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 255
+  },
+  {
+    "id": 252,
+    "name": "Socratic",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://socratic.org",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 256
+  },
+  {
+    "id": 253,
+    "name": "Question AI",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://questionai.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 257
+  },
+  {
+    "id": 254,
+    "name": "TutorAI",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://tutorai.me",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 258
+  },
+  {
+    "id": 255,
+    "name": "Learn.xyz",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://learn.xyz",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 259
+  },
+  {
+    "id": 256,
+    "name": "Duolingo",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://duolingo.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 260
+  },
+  {
+    "id": 257,
+    "name": "ELSA Speak",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://elsaspeak.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 261
+  },
+  {
+    "id": 258,
+    "name": "Speak",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://speak.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 262
+  },
+  {
+    "id": 259,
+    "name": "Praktika",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://praktika.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 263
+  },
+  {
+    "id": 260,
+    "name": "TalkPal",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://talkpal.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 264
+  },
+  {
+    "id": 261,
+    "name": "Loora",
+    "category": "Belajar & Pendidikan",
+    "categories": [
+      "Belajar & Pendidikan"
+    ],
+    "description": "Tutor, latihan, dan pembelajaran",
+    "url": "https://loora.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 265
+  },
+  {
+    "id": 262,
+    "name": "Mathpix",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://mathpix.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 266
+  },
+  {
+    "id": 263,
+    "name": "Nanonets",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://nanonets.com",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 267
+  },
+  {
+    "id": 264,
+    "name": "OCR.space",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://ocr.space",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 268
+  },
+  {
+    "id": 265,
+    "name": "Google Cloud Vision",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://cloud.google.com/vision",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 269
+  },
+  {
+    "id": 266,
+    "name": "Azure AI Document Intelligence",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://azure.microsoft.com/products/ai-services/ai-document-intelligence",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 270
+  },
+  {
+    "id": 267,
+    "name": "Amazon Textract",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://aws.amazon.com/textract",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 271
+  },
+  {
+    "id": 268,
+    "name": "PaddleOCR",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://github.com/PaddlePaddle/PaddleOCR",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 272
+  },
+  {
+    "id": 269,
+    "name": "EasyOCR",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://github.com/JaidedAI/EasyOCR",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 273
+  },
+  {
+    "id": 270,
+    "name": "Surya OCR",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://github.com/datalab-to/surya",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 274
+  },
+  {
+    "id": 271,
+    "name": "Marker",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://github.com/datalab-to/marker",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 275
+  },
+  {
+    "id": 272,
+    "name": "Docling",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://github.com/docling-project/docling",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 276
+  },
+  {
+    "id": 273,
+    "name": "Unstructured",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://unstructured.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 277
+  },
+  {
+    "id": 274,
+    "name": "LlamaParse",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF",
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://llamaindex.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 278
+  },
+  {
+    "id": 275,
+    "name": "Mistral OCR",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://mistral.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 279
+  },
+  {
+    "id": 276,
+    "name": "Adobe Acrobat AI",
+    "category": "OCR & PDF",
+    "categories": [
+      "OCR & PDF"
+    ],
+    "description": "Mengekstrak dan memahami dokumen",
+    "url": "https://adobe.com/acrobat",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 280
+  },
+  {
+    "id": 277,
+    "name": "Dify",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://dify.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 281
+  },
+  {
+    "id": 278,
+    "name": "Flowise",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://flowiseai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 282
+  },
+  {
+    "id": 279,
+    "name": "Langflow",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://langflow.org",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 283
+  },
+  {
+    "id": 280,
+    "name": "LangChain",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://langchain.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 284
+  },
+  {
+    "id": 281,
+    "name": "Haystack",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://haystack.deepset.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 286
+  },
+  {
+    "id": 282,
+    "name": "Rasa",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://rasa.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 287
+  },
+  {
+    "id": 283,
+    "name": "Botpress",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://botpress.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 288
+  },
+  {
+    "id": 284,
+    "name": "Voiceflow",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://voiceflow.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 289
+  },
+  {
+    "id": 285,
+    "name": "Chatbase",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://chatbase.co",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 290
+  },
+  {
+    "id": 286,
+    "name": "CustomGPT.ai",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://customgpt.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 291
+  },
+  {
+    "id": 287,
+    "name": "DocsBot AI",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://docsbot.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 292
+  },
+  {
+    "id": 288,
+    "name": "AnythingLLM",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://anythingllm.com",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 293
+  },
+  {
+    "id": 289,
+    "name": "Open WebUI",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://openwebui.com",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 294
+  },
+  {
+    "id": 290,
+    "name": "LibreChat",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://librechat.ai",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 295
+  },
+  {
+    "id": 291,
+    "name": "Ollama",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://ollama.com",
+    "access": "Gratis",
+    "platform": "Web + Desktop",
+    "original": 296
+  },
+  {
+    "id": 292,
+    "name": "LM Studio",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://lmstudio.ai",
+    "access": "Gratis",
+    "platform": "Web + Desktop",
+    "original": 297
+  },
+  {
+    "id": 293,
+    "name": "Jan",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://jan.ai",
+    "access": "Gratis",
+    "platform": "Web + Desktop",
+    "original": 298
+  },
+  {
+    "id": 294,
+    "name": "GPT4All",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://gpt4all.io",
+    "access": "Gratis",
+    "platform": "Web + Desktop",
+    "original": 299
+  },
+  {
+    "id": 295,
+    "name": "Chroma",
+    "category": "RAG & Chatbot Builder",
+    "categories": [
+      "RAG & Chatbot Builder"
+    ],
+    "description": "Membangun chatbot berbasis data dan RAG",
+    "url": "https://trychroma.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 300
+  },
+  {
+    "id": 296,
+    "name": "Remini",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://remini.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Aplikasi",
+    "original": 301
+  },
+  {
+    "id": 297,
+    "name": "Topaz Photo",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://topazlabs.com",
+    "access": "Berbayar",
+    "platform": "Web + Desktop",
+    "original": 302
+  },
+  {
+    "id": 298,
+    "name": "Let’s Enhance",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://letsenhance.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 303
+  },
+  {
+    "id": 299,
+    "name": "Upscale.media",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://upscale.media",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 304
+  },
+  {
+    "id": 300,
+    "name": "Remove.bg",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://remove.bg",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 305
+  },
+  {
+    "id": 301,
+    "name": "Cleanup.pictures",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://cleanup.pictures",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 306
+  },
+  {
+    "id": 302,
+    "name": "Pixelcut",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://pixelcut.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 307
+  },
+  {
+    "id": 303,
+    "name": "Cutout.Pro",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://cutout.pro",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 308
+  },
+  {
+    "id": 304,
+    "name": "VanceAI",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://vanceai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 309
+  },
+  {
+    "id": 305,
+    "name": "Magnific AI",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://magnific.ai",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 310
+  },
+  {
+    "id": 306,
+    "name": "Palette.fm",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://palette.fm",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 311
+  },
+  {
+    "id": 307,
+    "name": "Hotpot.ai",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://hotpot.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 312
+  },
+  {
+    "id": 308,
+    "name": "Face26",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://face26.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 313
+  },
+  {
+    "id": 309,
+    "name": "AirBrush",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://airbrush.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 314
+  },
+  {
+    "id": 310,
+    "name": "YouCam Perfect",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://perfectcorp.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 315
+  },
+  {
+    "id": 311,
+    "name": "Evoto AI",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://evoto.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 316
+  },
+  {
+    "id": 312,
+    "name": "Luminar Neo",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://skylum.com/luminar",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 317
+  },
+  {
+    "id": 313,
+    "name": "ON1 Photo RAW",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://on1.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web + Desktop",
+    "original": 318
+  },
+  {
+    "id": 314,
+    "name": "Aftershoot",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://aftershoot.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 319
+  },
+  {
+    "id": 315,
+    "name": "Imagen AI",
+    "category": "Edit & Enhance Foto",
+    "categories": [
+      "Edit & Enhance Foto"
+    ],
+    "description": "Memperbaiki dan mengedit foto",
+    "url": "https://imagen-ai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 320
+  },
+  {
+    "id": 316,
+    "name": "Predis.ai",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://predis.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 321
+  },
+  {
+    "id": 317,
+    "name": "Ocoya",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://ocoya.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 322
+  },
+  {
+    "id": 318,
+    "name": "Buffer",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://buffer.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 323
+  },
+  {
+    "id": 319,
+    "name": "Hootsuite",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://hootsuite.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 324
+  },
+  {
+    "id": 320,
+    "name": "SocialBee",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://socialbee.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 325
+  },
+  {
+    "id": 321,
+    "name": "FeedHive",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://feedhive.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 326
+  },
+  {
+    "id": 322,
+    "name": "Taplio",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://taplio.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 327
+  },
+  {
+    "id": 323,
+    "name": "Tweet Hunter",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://tweethunter.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 328
+  },
+  {
+    "id": 324,
+    "name": "Hypefury",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://hypefury.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 329
+  },
+  {
+    "id": 325,
+    "name": "Flick",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://flick.social",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 330
+  },
+  {
+    "id": 326,
+    "name": "AdCreative.ai",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://adcreative.ai",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 331
+  },
+  {
+    "id": 327,
+    "name": "Pencil",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://trypencil.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 332
+  },
+  {
+    "id": 328,
+    "name": "Creatify",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://creatify.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 333
+  },
+  {
+    "id": 329,
+    "name": "Arcads",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://arcads.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 334
+  },
+  {
+    "id": 330,
+    "name": "Quickads",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://quickads.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 335
+  },
+  {
+    "id": 331,
+    "name": "Surfer SEO",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://surferseo.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 337
+  },
+  {
+    "id": 332,
+    "name": "Frase",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://frase.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 338
+  },
+  {
+    "id": 333,
+    "name": "NeuronWriter",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://neuronwriter.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 339
+  },
+  {
+    "id": 334,
+    "name": "MarketMuse",
+    "category": "Marketing & Sosmed",
+    "categories": [
+      "Marketing & Sosmed"
+    ],
+    "description": "Membuat dan mengoptimalkan konten pemasaran",
+    "url": "https://marketmuse.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 340
+  },
+  {
+    "id": 335,
+    "name": "Intercom Fin",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://intercom.com",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 341
+  },
+  {
+    "id": 336,
+    "name": "Zendesk AI",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://zendesk.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 342
+  },
+  {
+    "id": 337,
+    "name": "Freshdesk",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://freshworks.com/freshdesk",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 343
+  },
+  {
+    "id": 338,
+    "name": "Tidio",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://tidio.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 344
+  },
+  {
+    "id": 339,
+    "name": "Manychat",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://manychat.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 345
+  },
+  {
+    "id": 340,
+    "name": "Landbot",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://landbot.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 346
+  },
+  {
+    "id": 341,
+    "name": "Ada",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://ada.cx",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 347
+  },
+  {
+    "id": 342,
+    "name": "Gorgias",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://gorgias.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 348
+  },
+  {
+    "id": 343,
+    "name": "HubSpot AI",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://hubspot.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 349
+  },
+  {
+    "id": 344,
+    "name": "Salesforce Einstein",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://salesforce.com",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 350
+  },
+  {
+    "id": 345,
+    "name": "Zoho Zia",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://zoho.com/zia",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 351
+  },
+  {
+    "id": 346,
+    "name": "Apollo.io",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://apollo.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 352
+  },
+  {
+    "id": 347,
+    "name": "Clay",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://clay.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 353
+  },
+  {
+    "id": 348,
+    "name": "Lavender",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://lavender.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 354
+  },
+  {
+    "id": 349,
+    "name": "Regie.ai",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://regie.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 355
+  },
+  {
+    "id": 350,
+    "name": "Gong",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://gong.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 356
+  },
+  {
+    "id": 351,
+    "name": "Avoma",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://avoma.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 357
+  },
+  {
+    "id": 352,
+    "name": "Dialpad AI",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://dialpad.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 358
+  },
+  {
+    "id": 353,
+    "name": "PolyAI",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://poly.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 359
+  },
+  {
+    "id": 354,
+    "name": "Bland AI",
+    "category": "Bisnis & Customer Service",
+    "categories": [
+      "Bisnis & Customer Service"
+    ],
+    "description": "Membantu penjualan dan layanan pelanggan",
+    "url": "https://bland.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 360
+  },
+  {
+    "id": 355,
+    "name": "Kickresume",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://kickresume.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 361
+  },
+  {
+    "id": 356,
+    "name": "Rezi",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://rezi.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 362
+  },
+  {
+    "id": 357,
+    "name": "Teal",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://tealhq.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 363
+  },
+  {
+    "id": 358,
+    "name": "Resume.io",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://resume.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 364
+  },
+  {
+    "id": 359,
+    "name": "Enhancv",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://enhancv.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 365
+  },
+  {
+    "id": 360,
+    "name": "Resume Worded",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://resumeworded.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 366
+  },
+  {
+    "id": 361,
+    "name": "Jobscan",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://jobscan.co",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 367
+  },
+  {
+    "id": 362,
+    "name": "Huntr",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://huntr.co",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 368
+  },
+  {
+    "id": 363,
+    "name": "Careerflow",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://careerflow.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 369
+  },
+  {
+    "id": 364,
+    "name": "Final Round AI",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://finalroundai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 370
+  },
+  {
+    "id": 365,
+    "name": "Huru",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://huru.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 371
+  },
+  {
+    "id": 366,
+    "name": "Yoodli",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://yoodli.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 372
+  },
+  {
+    "id": 367,
+    "name": "Interview Warmup",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://grow.google/certificates/interview-warmup",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 373
+  },
+  {
+    "id": 368,
+    "name": "Jobright",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://jobright.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 374
+  },
+  {
+    "id": 369,
+    "name": "Sonara",
+    "category": "Karier & CV",
+    "categories": [
+      "Karier & CV"
+    ],
+    "description": "Membuat CV dan mempersiapkan karier",
+    "url": "https://sonara.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 375
+  },
+  {
+    "id": 370,
+    "name": "Planner 5D",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://planner5d.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 376
+  },
+  {
+    "id": 371,
+    "name": "Homestyler",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://homestyler.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 377
+  },
+  {
+    "id": 372,
+    "name": "RoomGPT",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://roomgpt.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 378
+  },
+  {
+    "id": 373,
+    "name": "Interior AI",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://interiorai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 379
+  },
+  {
+    "id": 374,
+    "name": "REimagineHome",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://reimaginehome.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 380
+  },
+  {
+    "id": 375,
+    "name": "DecorMatters",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://decormatters.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 381
+  },
+  {
+    "id": 376,
+    "name": "Coohom",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://coohom.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 382
+  },
+  {
+    "id": 377,
+    "name": "Foyr Neo",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://foyr.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 383
+  },
+  {
+    "id": 378,
+    "name": "Maket",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://maket.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 384
+  },
+  {
+    "id": 379,
+    "name": "ArkDesign",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://arkdesign.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 385
+  },
+  {
+    "id": 380,
+    "name": "LookX AI",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://lookx.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 386
+  },
+  {
+    "id": 381,
+    "name": "mnml.ai",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://mnml.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 387
+  },
+  {
+    "id": 382,
+    "name": "PromeAI",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://promeai.pro",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 388
+  },
+  {
+    "id": 383,
+    "name": "Vizcom",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://vizcom.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 389
+  },
+  {
+    "id": 384,
+    "name": "Veras",
+    "category": "Arsitektur & Interior",
+    "categories": [
+      "Arsitektur & Interior"
+    ],
+    "description": "Mendesain dan memvisualisasikan ruangan",
+    "url": "https://evolvelab.io/veras",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 390
+  },
+  {
+    "id": 385,
+    "name": "OpenRouter",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://openrouter.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 391
+  },
+  {
+    "id": 386,
+    "name": "Together AI",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://together.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 392
+  },
+  {
+    "id": 387,
+    "name": "Fireworks AI",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://fireworks.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 393
+  },
+  {
+    "id": 388,
+    "name": "GroqCloud",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://groq.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 394
+  },
+  {
+    "id": 389,
+    "name": "Replicate",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://replicate.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 395
+  },
+  {
+    "id": 390,
+    "name": "Fal.ai",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://fal.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 396
+  },
+  {
+    "id": 391,
+    "name": "Modal",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://modal.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 397
+  },
+  {
+    "id": 392,
+    "name": "RunPod",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://runpod.io",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 398
+  },
+  {
+    "id": 393,
+    "name": "Vast.ai",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://vast.ai",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 399
+  },
+  {
+    "id": 394,
+    "name": "Lambda",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://lambda.ai",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 400
+  },
+  {
+    "id": 395,
+    "name": "Baseten",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://baseten.co",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 401
+  },
+  {
+    "id": 396,
+    "name": "BentoML",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://bentoml.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 402
+  },
+  {
+    "id": 397,
+    "name": "vLLM",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://vllm.ai",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 403
+  },
+  {
+    "id": 398,
+    "name": "llama.cpp",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://github.com/ggml-org/llama.cpp",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 404
+  },
+  {
+    "id": 399,
+    "name": "LiteLLM",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://litellm.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 405
+  },
+  {
+    "id": 400,
+    "name": "LangSmith",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://smith.langchain.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 406
+  },
+  {
+    "id": 401,
+    "name": "Langfuse",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://langfuse.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 407
+  },
+  {
+    "id": 402,
+    "name": "Arize Phoenix",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://phoenix.arize.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 408
+  },
+  {
+    "id": 403,
+    "name": "Ragas",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://ragas.io",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 409
+  },
+  {
+    "id": 404,
+    "name": "DeepEval",
+    "category": "API & Infrastruktur",
+    "categories": [
+      "API & Infrastruktur"
+    ],
+    "description": "Menjalankan dan mengintegrasikan model AI",
+    "url": "https://deepeval.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 410
+  },
+  {
+    "id": 405,
+    "name": "Looka",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://looka.com",
+    "access": "Berbayar",
+    "platform": "Web / cek platform",
+    "original": 411
+  },
+  {
+    "id": 406,
+    "name": "LogoAI",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://logoai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 412
+  },
+  {
+    "id": 407,
+    "name": "Brandmark",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://brandmark.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 413
+  },
+  {
+    "id": 408,
+    "name": "Logo.com",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://logo.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 414
+  },
+  {
+    "id": 409,
+    "name": "Designs.ai",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://designs.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 415
+  },
+  {
+    "id": 410,
+    "name": "BrandCrowd",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://brandcrowd.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 416
+  },
+  {
+    "id": 411,
+    "name": "Hatchful",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://shopify.com/tools/logo-maker",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 417
+  },
+  {
+    "id": 412,
+    "name": "Logomaster.ai",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://logomaster.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 418
+  },
+  {
+    "id": 413,
+    "name": "Tailor Brands",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://tailorbrands.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 419
+  },
+  {
+    "id": 414,
+    "name": "Logo Diffusion",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://logodiffusion.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 420
+  },
+  {
+    "id": 415,
+    "name": "LogoFast",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://logofa.st",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 421
+  },
+  {
+    "id": 416,
+    "name": "Kittl",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://kittl.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 422
+  },
+  {
+    "id": 417,
+    "name": "Brandfetch",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://brandfetch.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 423
+  },
+  {
+    "id": 418,
+    "name": "Khroma",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://khroma.co",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 424
+  },
+  {
+    "id": 419,
+    "name": "Huemint",
+    "category": "Logo & Branding",
+    "categories": [
+      "Logo & Branding"
+    ],
+    "description": "Membuat logo dan identitas visual",
+    "url": "https://huemint.com",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 425
+  },
+  {
+    "id": 420,
+    "name": "Whisper",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://github.com/openai/whisper",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 426
+  },
+  {
+    "id": 421,
+    "name": "WhisperX",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://github.com/m-bain/whisperX",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 427
+  },
+  {
+    "id": 422,
+    "name": "AssemblyAI",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://assemblyai.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 428
+  },
+  {
+    "id": 423,
+    "name": "Deepgram",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://deepgram.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 429
+  },
+  {
+    "id": 424,
+    "name": "Speechmatics",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://speechmatics.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 430
+  },
+  {
+    "id": 425,
+    "name": "Sonix",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://sonix.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 431
+  },
+  {
+    "id": 426,
+    "name": "Happy Scribe",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://happyscribe.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 432
+  },
+  {
+    "id": 427,
+    "name": "Maestra",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://maestra.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 433
+  },
+  {
+    "id": 428,
+    "name": "Rask AI",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://rask.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 434
+  },
+  {
+    "id": 429,
+    "name": "Dubverse",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://dubverse.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 435
+  },
+  {
+    "id": 430,
+    "name": "Papercup",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://papercup.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 436
+  },
+  {
+    "id": 431,
+    "name": "Submagic",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://submagic.co",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 438
+  },
+  {
+    "id": 432,
+    "name": "Zeemo",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://zeemo.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 439
+  },
+  {
+    "id": 433,
+    "name": "Checksub",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://checksub.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 440
+  },
+  {
+    "id": 434,
+    "name": "Kapwing",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://kapwing.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 441
+  },
+  {
+    "id": 435,
+    "name": "Riverside",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://riverside.fm",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 442
+  },
+  {
+    "id": 436,
+    "name": "Notta",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://notta.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 443
+  },
+  {
+    "id": 437,
+    "name": "TurboScribe",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://turboscribe.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 444
+  },
+  {
+    "id": 438,
+    "name": "Transkriptor",
+    "category": "Subtitle & Transkripsi",
+    "categories": [
+      "Subtitle & Transkripsi"
+    ],
+    "description": "Mengubah audio ke teks, subtitle, dan dubbing",
+    "url": "https://transkriptor.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 445
+  },
+  {
+    "id": 439,
+    "name": "Power BI Copilot",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://powerbi.microsoft.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 446
+  },
+  {
+    "id": 440,
+    "name": "Tableau AI",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://tableau.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 447
+  },
+  {
+    "id": 441,
+    "name": "ThoughtSpot",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://thoughtspot.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 448
+  },
+  {
+    "id": 442,
+    "name": "Polymer",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://polymersearch.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 449
+  },
+  {
+    "id": 443,
+    "name": "Rows AI",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://rows.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 450
+  },
+  {
+    "id": 444,
+    "name": "Formula Bot",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://formulabot.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 451
+  },
+  {
+    "id": 445,
+    "name": "Numerous.ai",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://numerous.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 452
+  },
+  {
+    "id": 446,
+    "name": "GPTExcel",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://gptexcel.uk",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 453
+  },
+  {
+    "id": 447,
+    "name": "Ajelix",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://ajelix.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 454
+  },
+  {
+    "id": 448,
+    "name": "Coefficient",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://coefficient.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 455
+  },
+  {
+    "id": 449,
+    "name": "Equals",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://equals.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 456
+  },
+  {
+    "id": 450,
+    "name": "Bricks",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://thebricks.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 457
+  },
+  {
+    "id": 451,
+    "name": "Quadratic",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://quadratic.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 458
+  },
+  {
+    "id": 452,
+    "name": "DataSquirrel",
+    "category": "Analitik & Spreadsheet",
+    "categories": [
+      "Analitik & Spreadsheet"
+    ],
+    "description": "Menganalisis data dan spreadsheet",
+    "url": "https://datasquirrel.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 459
+  },
+  {
+    "id": 453,
+    "name": "Napkin AI",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://napkin.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 461
+  },
+  {
+    "id": 454,
+    "name": "Whimsical AI",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://whimsical.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 462
+  },
+  {
+    "id": 455,
+    "name": "Miro AI",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://miro.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 463
+  },
+  {
+    "id": 456,
+    "name": "Lucidchart AI",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://lucidchart.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 464
+  },
+  {
+    "id": 457,
+    "name": "Eraser",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://eraser.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 465
+  },
+  {
+    "id": 458,
+    "name": "Mermaid Chart",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://mermaidchart.com",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 466
+  },
+  {
+    "id": 459,
+    "name": "Creately",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://creately.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 467
+  },
+  {
+    "id": 460,
+    "name": "EdrawMax",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://edrawsoft.com/edrawmax",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 468
+  },
+  {
+    "id": 461,
+    "name": "GitMind",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://gitmind.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 469
+  },
+  {
+    "id": 462,
+    "name": "Mapify",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://mapify.so",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 470
+  },
+  {
+    "id": 463,
+    "name": "MyMap AI",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://mymap.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 471
+  },
+  {
+    "id": 464,
+    "name": "Xmind AI",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://xmind.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 472
+  },
+  {
+    "id": 465,
+    "name": "Boardmix",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://boardmix.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 474
+  },
+  {
+    "id": 466,
+    "name": "FigJam AI",
+    "category": "Diagram & Mind Map",
+    "categories": [
+      "Diagram & Mind Map"
+    ],
+    "description": "Membuat diagram, flowchart, dan mind map",
+    "url": "https://figma.com/figjam",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 475
+  },
+  {
+    "id": 467,
+    "name": "Ultralytics",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://ultralytics.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 476
+  },
+  {
+    "id": 468,
+    "name": "CVAT",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://cvat.ai",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 477
+  },
+  {
+    "id": 469,
+    "name": "Supervisely",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://supervisely.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 478
+  },
+  {
+    "id": 470,
+    "name": "Encord",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://encord.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 479
+  },
+  {
+    "id": 471,
+    "name": "LandingLens",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://landing.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 480
+  },
+  {
+    "id": 472,
+    "name": "Edge Impulse",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://edgeimpulse.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 481
+  },
+  {
+    "id": 473,
+    "name": "FiftyOne",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://voxel51.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 482
+  },
+  {
+    "id": 474,
+    "name": "ClearML",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://clear.ml",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 483
+  },
+  {
+    "id": 475,
+    "name": "MLflow",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://mlflow.org",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 484
+  },
+  {
+    "id": 476,
+    "name": "DVC",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://dvc.org",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 485
+  },
+  {
+    "id": 477,
+    "name": "Labelbox",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://labelbox.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 486
+  },
+  {
+    "id": 478,
+    "name": "Snorkel AI",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://snorkel.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 487
+  },
+  {
+    "id": 479,
+    "name": "Cleanlab",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://cleanlab.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 488
+  },
+  {
+    "id": 480,
+    "name": "Argilla",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://argilla.io",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 489
+  },
+  {
+    "id": 481,
+    "name": "Gradio",
+    "category": "Computer Vision & Dataset",
+    "categories": [
+      "Computer Vision & Dataset"
+    ],
+    "description": "Melabeli dataset dan mengembangkan computer vision",
+    "url": "https://gradio.app",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 490
+  },
+  {
+    "id": 482,
+    "name": "Fillout",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://fillout.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 491
+  },
+  {
+    "id": 483,
+    "name": "Typeform",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://typeform.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 492
+  },
+  {
+    "id": 484,
+    "name": "Jotform AI",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://jotform.com/ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 493
+  },
+  {
+    "id": 485,
+    "name": "Tally",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://tally.so",
+    "access": "Gratis",
+    "platform": "Web / cek platform",
+    "original": 494
+  },
+  {
+    "id": 486,
+    "name": "Formless",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://formless.ai",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 495
+  },
+  {
+    "id": 487,
+    "name": "Formstack",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://formstack.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 496
+  },
+  {
+    "id": 488,
+    "name": "Airtable AI",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://airtable.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 497
+  },
+  {
+    "id": 489,
+    "name": "Baserow",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://baserow.io",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 498
+  },
+  {
+    "id": 490,
+    "name": "Retool AI",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://retool.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 499
+  },
+  {
+    "id": 491,
+    "name": "Appsmith",
+    "category": "Form & No-code",
+    "categories": [
+      "Form & No-code"
+    ],
+    "description": "Membuat form, database, dan aplikasi no-code",
+    "url": "https://appsmith.com",
+    "access": "Freemium / cek situs",
+    "platform": "Web / cek platform",
+    "original": 500
+  }
+]

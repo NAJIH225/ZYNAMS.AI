@@ -1,0 +1,1 @@
+{"name": "ZYNAMS AI", "short_name": "ZYNAMS", "description": "Bersama Zynams, Tugasmu Beres, Hidupmu Nggak Stres!", "start_url": "./index.html", "display": "standalone", "background_color": "#090e21", "theme_color": "#090e21", "icons": [{"src": "app-symbol.webp", "sizes": "any", "type": "image/webp"}]}
